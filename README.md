@@ -10,9 +10,8 @@ Download the newest one from [Releases](https://github.com/everybodyai/quickai-a
   or another server of the OpenAI chat API.
 - Shows a model's thinking apart from its answer, stops an answer at once, and stops a model that goes in circles.
 - Voice, experimental and off until you turn it on: talk a message, hear the answers read aloud, or hold a spoken
-  conversation, also by a wake word. What the microphone hears is written down on the phone; the speech model, the
-  voice and the wake-word model are downloaded only when first needed. While it listens from behind other apps,
-  Android shows a notification.
+  conversation. What the microphone hears is written down on the phone; the speech model and the voice are downloaded
+  only when first needed. While a conversation goes on behind other apps, Android shows a notification.
 - Keeps chats on the phone. A chat with a computer is sent to that computer, and model downloads come from Hugging Face.
 
 ## Install
