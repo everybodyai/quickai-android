@@ -6,9 +6,13 @@ Download the newest one from [Releases](https://github.com/everybodyai/quickai-a
 
 - Runs small AI models on the phone with llama.cpp. The Models page offers models chosen for phones from QuickAI's
   recommended list, checks every file as it arrives, and shows which models fit the phone's memory.
-- Chats with the models of your own computer on the same network: QuickAI's llama.cpp, llama-server, Ollama, LM Studio
-  or another server of the OpenAI chat API.
+- Chats with the models of your own computer on the same network. With QuickAI 0.2.15 or later on the computer, start a
+  model there, choose **Connect an app › Phone**, turn on **Let phones connect**, and scan the code it shows
+  (**Computers › Scan a code**): the phone then lists each model that runs there. A llama-server, Ollama, LM Studio or
+  another server of the OpenAI chat API is connected by its address.
 - Shows a model's thinking apart from its answer, stops an answer at once, and stops a model that goes in circles.
+  **Let models think before they answer** in Settings asks models to answer at once when it is off; a model that always
+  thinks says so in its line.
 - Voice, experimental and off until you turn it on: talk a message, hear the answers read aloud, or hold a spoken
   conversation. What the microphone hears is written down on the phone; the speech model and the voice are downloaded
   only when first needed. While a conversation goes on behind other apps, Android shows a notification.
@@ -19,8 +23,9 @@ Download the newest one from [Releases](https://github.com/everybodyai/quickai-a
 Download the APK on the phone and open it. Android asks once to allow installs from that app. A new version installs
 over the old one and keeps your chats, computers and models.
 
-It needs Android 9 or later. To run models on the phone, it needs a 64-bit ARM processor with the ARMv8.2 dot product
-(most phones from 2018 on); without one, it can still chat with a computer.
+It needs Android 9 or later. Scanning a code asks for the camera, only when you scan. To run models on the phone, it
+needs a 64-bit ARM processor with the ARMv8.2 dot product (most phones from 2018 on); without one, it can still chat with
+a computer.
 
 To check a download: `sha256sum -c QuickAI-<version>-android.apk.sha256`.
 
@@ -28,8 +33,9 @@ To check a download: `sha256sum -c QuickAI-<version>-android.apk.sha256`.
 
 The app is under the MIT License. Its voice uses [quickai-whisper](https://github.com/everybodyai/quickai-whisper)
 (whisper.cpp, MIT License) and [quickai-voice](https://github.com/everybodyai/quickai-voice) (GNU GPL 3.0), with
-sherpa-onnx (Apache License 2.0) and ONNX Runtime (MIT License); models run with llama.cpp (MIT License). Their licences
-come with the app.
+sherpa-onnx (Apache License 2.0) and ONNX Runtime (MIT License); models run with llama.cpp (MIT License); the scanner
+uses CameraX and ZXing (Apache License 2.0). Their licences come with the app, and **Settings › About QuickAI** lists
+them.
 
 ## Problems
 
