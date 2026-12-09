@@ -31,11 +31,11 @@ To check a download: `sha256sum -c QuickAI-<version>-android.apk.sha256`.
 
 ## Licences
 
-The app is under the MIT License. Its voice uses [quickai-whisper](https://github.com/everybodyai/quickai-whisper)
-(whisper.cpp, MIT License) and [quickai-voice](https://github.com/everybodyai/quickai-voice) (GNU GPL 3.0), with
-sherpa-onnx (Apache License 2.0) and ONNX Runtime (MIT License); models run with llama.cpp (MIT License); the scanner
-uses CameraX and ZXing (Apache License 2.0). Their licences come with the app, and **Settings › About QuickAI** lists
-them.
+The app is free to use. Its engine is QuickAI's (MIT License). Its voice uses
+[quickai-whisper](https://github.com/everybodyai/quickai-whisper) (whisper.cpp, MIT License) and
+[quickai-voice](https://github.com/everybodyai/quickai-voice) (GNU GPL 3.0), with sherpa-onnx (Apache License 2.0) and
+ONNX Runtime (MIT License); models run with llama.cpp (MIT License); the scanner uses CameraX and ZXing (Apache License
+2.0). Their licences come with the app, and **Settings › About QuickAI** lists them.
 
 ## Problems
 
